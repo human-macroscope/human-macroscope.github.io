@@ -11,13 +11,17 @@ Important boundaries:
 - SFM v0.3 is an episode-centered draft proposal, not a validated model.
 - Descriptive models and normative recommendations remain separate.
 - The website does not collect questionnaire answers or research responses.
+- Encyclopedia definitions are quoted from the pinned glossary; explanations and examples are website copy and do not redefine terms.
 
 Primary pages:
 
-- /framework/ — conceptual architecture
+- / — the macroscope journey: one illustrated world from a person to a town's history
+- /encyclopedia/ — every canonical glossary term, quoted verbatim, with plain-language explanations and fictional examples
+- /framework/ — practical field guide across scales
 - /research/ — current research programs and evidence status
 - /methodology/ — claim types, validation, inference, and ethics
 - /explorer/ — SFM v0.3 research history and independent-review preview
 - /privacy/ — data-handling design
+- /brand/ — the nested-lens mark and usage rules
 
-Pinned core commit: 3b1c391bf3f506282b25021a03b58ff9db4462eb
+Pinned core commit: 25ec6159393f38eef28c3eb0055b3f2cc8bdeb41
