@@ -1,0 +1,23 @@
+# Human Macroscope
+
+Human Macroscope is a long-term interdisciplinary research project for studying
+humans and human collectives across scales. The public website presents the
+project; the scientific source of truth is https://github.com/human-macroscope/core.
+
+Important boundaries:
+
+- Current models and evidence maps are drafts.
+- The historical SFM person-family questionnaire and profiles are retired.
+- SFM v0.3 is an episode-centered draft proposal, not a validated model.
+- Descriptive models and normative recommendations remain separate.
+- The website does not collect questionnaire answers or research responses.
+
+Primary pages:
+
+- /framework/ — conceptual architecture
+- /research/ — current research programs and evidence status
+- /methodology/ — claim types, validation, inference, and ethics
+- /explorer/ — SFM v0.3 research history and independent-review preview
+- /privacy/ — data-handling design
+
+Pinned core commit: 3b1c391bf3f506282b25021a03b58ff9db4462eb
