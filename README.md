@@ -1,4 +1,13 @@
-# Human Macroscope — website preview
+<p align="center">
+  <a href="https://human-macroscope.github.io/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/human-macroscope/.github/main/profile/assets/org-banner-dark.png">
+      <img alt="Human Macroscope, a research project: see the person, then see the system." src="https://raw.githubusercontent.com/human-macroscope/.github/main/profile/assets/org-banner-light.png" width="100%">
+    </picture>
+  </a>
+</p>
+
+# Website preview
 
 This repository contains **generated files only**. It serves the unindexed
 preview of the Human Macroscope website at <https://human-macroscope.github.io/>.
